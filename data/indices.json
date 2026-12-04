@@ -10,7 +10,7 @@
       "rsi14": 50.4,
       "ma200_deviation_zscore": -1.29,
       "price_percentile_3y": 85.6,
-      "composite_score": 44.2,
+      "composite_score": 41.1,
       "timeframes": {
         "daily": [
           {
@@ -52354,7 +52354,7 @@
       "rsi14": 49.5,
       "ma200_deviation_zscore": -1.73,
       "price_percentile_3y": 82.0,
-      "composite_score": 42.3,
+      "composite_score": 39.2,
       "timeframes": {
         "daily": [
           {
@@ -104698,7 +104698,7 @@
       "rsi14": 50.2,
       "ma200_deviation_zscore": -1.43,
       "price_percentile_3y": 81.6,
-      "composite_score": 42.2,
+      "composite_score": 39.1,
       "timeframes": {
         "daily": [
           {

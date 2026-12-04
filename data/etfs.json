@@ -10,7 +10,7 @@
       "rsi14": 50.5,
       "ma200_deviation_zscore": -1.44,
       "price_percentile_3y": 85.4,
-      "composite_score": 43.8,
+      "composite_score": 40.6,
       "timeframes": {
         "daily": [
           {
@@ -52354,7 +52354,7 @@
       "rsi14": 49.5,
       "ma200_deviation_zscore": -1.52,
       "price_percentile_3y": 84.8,
-      "composite_score": 43.2,
+      "composite_score": 40.1,
       "timeframes": {
         "daily": [
           {
@@ -94050,7 +94050,7 @@
       "rsi14": 49.5,
       "ma200_deviation_zscore": -1.51,
       "price_percentile_3y": 84.5,
-      "composite_score": 43.2,
+      "composite_score": 40.1,
       "timeframes": {
         "daily": [
           {
@@ -146394,7 +146394,7 @@
       "rsi14": 49.5,
       "ma200_deviation_zscore": -1.51,
       "price_percentile_3y": 84.7,
-      "composite_score": 43.2,
+      "composite_score": 40.1,
       "timeframes": {
         "daily": [
           {
@@ -198738,7 +198738,7 @@
       "rsi14": 50.3,
       "ma200_deviation_zscore": -1.82,
       "price_percentile_3y": 82.4,
-      "composite_score": 42.3,
+      "composite_score": 39.2,
       "timeframes": {
         "daily": [
           {
@@ -251082,7 +251082,7 @@
       "rsi14": 50.7,
       "ma200_deviation_zscore": -1.9,
       "price_percentile_3y": 83.1,
-      "composite_score": 42.2,
+      "composite_score": 39.1,
       "timeframes": {
         "daily": [
           {
