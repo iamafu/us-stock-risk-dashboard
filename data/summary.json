@@ -1,8 +1,8 @@
 {
   "generated_at_source_date": "2026-12-16",
-  "market_temperature": 30.5,
+  "market_temperature": 31.2,
   "market_temperature_zone": "中性",
-  "dca_multiplier": 1.039,
+  "dca_multiplier": 1.038,
   "dca_multiplier_range_note": "有界傾斜範圍 0.9x-1.1x（AS-IS 設計，連續公式，未採門檻觸發版本）",
   "vix": {
     "date": "2026-12-16",
