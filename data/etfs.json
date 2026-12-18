@@ -4,13 +4,13 @@
       "id": "VTI",
       "name": "Vanguard 全市場",
       "type": "etf",
-      "date": "2026-12-16",
-      "close": 343.82,
-      "change_pct": 0.2,
-      "rsi14": 35.4,
-      "ma200_deviation_zscore": -2.68,
-      "price_percentile_3y": 78.2,
-      "composite_score": 31.0,
+      "date": "2026-12-17",
+      "close": 354.71,
+      "change_pct": 3.17,
+      "rsi14": 47.0,
+      "ma200_deviation_zscore": -2.02,
+      "price_percentile_3y": 80.6,
+      "composite_score": 37.9,
       "timeframes": {
         "daily": [
           {
@@ -41092,6 +41092,14 @@
             "low": 339.79,
             "close": 343.82,
             "volume": 4691447
+          },
+          {
+            "date": "2026-12-17",
+            "open": 348.0,
+            "high": 354.71,
+            "low": 348.0,
+            "close": 354.71,
+            "volume": 3658501
           }
         ],
         "weekly": [
@@ -49618,10 +49626,10 @@
           {
             "date": "2026-12-18",
             "open": 346.75,
-            "high": 346.8,
+            "high": 354.71,
             "low": 339.79,
-            "close": 343.82,
-            "volume": 4722461
+            "close": 354.71,
+            "volume": 8380962
           }
         ],
         "monthly": [
@@ -51590,8 +51598,8 @@
             "open": 364.01,
             "high": 365.715,
             "low": 339.79,
-            "close": 343.82,
-            "volume": 33370729
+            "close": 354.71,
+            "volume": 37029230
           }
         ],
         "quarterly": [
@@ -52248,8 +52256,8 @@
             "open": 375.36,
             "high": 383.85,
             "low": 338.37,
-            "close": 343.82,
-            "volume": 194380158
+            "close": 354.71,
+            "volume": 198038659
           }
         ],
         "yearly": [
@@ -52418,8 +52426,8 @@
             "open": 337.15,
             "high": 385.1199,
             "low": 310.4,
-            "close": 343.82,
-            "volume": 1015079055
+            "close": 354.71,
+            "volume": 1018737556
           }
         ]
       }
@@ -52428,13 +52436,13 @@
       "id": "VOO",
       "name": "Vanguard S&P 500",
       "type": "etf",
-      "date": "2026-12-16",
-      "close": 639.83,
-      "change_pct": 0.28,
-      "rsi14": 34.8,
-      "ma200_deviation_zscore": -2.77,
-      "price_percentile_3y": 78.2,
-      "composite_score": 30.8,
+      "date": "2026-12-17",
+      "close": 660.95,
+      "change_pct": 3.3,
+      "rsi14": 46.9,
+      "ma200_deviation_zscore": -2.08,
+      "price_percentile_3y": 80.6,
+      "composite_score": 37.7,
       "timeframes": {
         "daily": [
           {
@@ -85156,6 +85164,14 @@
             "low": 632.1588,
             "close": 639.83,
             "volume": 23469309
+          },
+          {
+            "date": "2026-12-17",
+            "open": 647.99,
+            "high": 661.1,
+            "low": 647.77,
+            "close": 660.95,
+            "volume": 13805872
           }
         ],
         "weekly": [
@@ -91954,10 +91970,10 @@
           {
             "date": "2026-12-18",
             "open": 644.555,
-            "high": 645.13,
+            "high": 661.1,
             "low": 632.1588,
-            "close": 639.83,
-            "volume": 23526714
+            "close": 660.95,
+            "volume": 37332586
           }
         ],
         "monthly": [
@@ -93526,8 +93542,8 @@
             "open": 678.74,
             "high": 681.32,
             "low": 632.1588,
-            "close": 639.83,
-            "volume": 106881030
+            "close": 660.95,
+            "volume": 120686902
           }
         ],
         "quarterly": [
@@ -94056,8 +94072,8 @@
             "open": 702.555,
             "high": 718.46,
             "low": 631.235,
-            "close": 639.83,
-            "volume": 445173304
+            "close": 660.95,
+            "volume": 458979176
           }
         ],
         "yearly": [
@@ -94194,8 +94210,8 @@
             "open": 630.64,
             "high": 718.46,
             "low": 578.46,
-            "close": 639.83,
-            "volume": 2073846990
+            "close": 660.95,
+            "volume": 2087652862
           }
         ]
       }
@@ -94204,13 +94220,13 @@
       "id": "IVV",
       "name": "iShares S&P 500",
       "type": "etf",
-      "date": "2026-12-16",
-      "close": 696.48,
-      "change_pct": 0.28,
-      "rsi14": 34.1,
-      "ma200_deviation_zscore": -2.84,
-      "price_percentile_3y": 77.0,
-      "composite_score": 30.3,
+      "date": "2026-12-17",
+      "close": 719.29,
+      "change_pct": 3.28,
+      "rsi14": 46.0,
+      "ma200_deviation_zscore": -2.15,
+      "price_percentile_3y": 80.0,
+      "composite_score": 37.1,
       "timeframes": {
         "daily": [
           {
@@ -135292,6 +135308,14 @@
             "low": 688.05,
             "close": 696.48,
             "volume": 21561890
+          },
+          {
+            "date": "2026-12-17",
+            "open": 705.28,
+            "high": 719.59,
+            "low": 705.11,
+            "close": 719.29,
+            "volume": 11792214
           }
         ],
         "weekly": [
@@ -143818,10 +143842,10 @@
           {
             "date": "2026-12-18",
             "open": 701.55,
-            "high": 702.06,
+            "high": 719.59,
             "low": 688.05,
-            "close": 696.48,
-            "volume": 21614723
+            "close": 719.29,
+            "volume": 33406937
           }
         ],
         "monthly": [
@@ -145790,8 +145814,8 @@
             "open": 741.39,
             "high": 744.54,
             "low": 688.05,
-            "close": 696.48,
-            "volume": 87216201
+            "close": 719.29,
+            "volume": 99008415
           }
         ],
         "quarterly": [
@@ -146448,8 +146472,8 @@
             "open": 767.68,
             "high": 785.03,
             "low": 688.05,
-            "close": 696.48,
-            "volume": 322260582
+            "close": 719.29,
+            "volume": 334052796
           }
         ],
         "yearly": [
@@ -146618,8 +146642,8 @@
             "open": 688.74,
             "high": 785.03,
             "low": 632.14,
-            "close": 696.48,
-            "volume": 1789642424
+            "close": 719.29,
+            "volume": 1801434638
           }
         ]
       }
@@ -146628,13 +146652,13 @@
       "id": "SPY",
       "name": "SPDR S&P 500",
       "type": "etf",
-      "date": "2026-12-16",
-      "close": 696.15,
-      "change_pct": 0.25,
-      "rsi14": 35.0,
-      "ma200_deviation_zscore": -2.77,
-      "price_percentile_3y": 78.2,
-      "composite_score": 30.8,
+      "date": "2026-12-17",
+      "close": 719.14,
+      "change_pct": 3.3,
+      "rsi14": 47.0,
+      "ma200_deviation_zscore": -2.07,
+      "price_percentile_3y": 80.6,
+      "composite_score": 37.7,
       "timeframes": {
         "daily": [
           {
@@ -187716,6 +187740,14 @@
             "low": 687.77,
             "close": 696.15,
             "volume": 64122005
+          },
+          {
+            "date": "2026-12-17",
+            "open": 704.91,
+            "high": 719.24,
+            "low": 704.87,
+            "close": 719.14,
+            "volume": 74581650
           }
         ],
         "weekly": [
@@ -196242,10 +196274,10 @@
           {
             "date": "2026-12-18",
             "open": 701.2,
-            "high": 701.77,
+            "high": 719.24,
             "low": 687.77,
-            "close": 696.15,
-            "volume": 64701133
+            "close": 719.14,
+            "volume": 139282783
           }
         ],
         "monthly": [
@@ -198214,8 +198246,8 @@
             "open": 737.94,
             "high": 741.24,
             "low": 687.77,
-            "close": 696.15,
-            "volume": 442216512
+            "close": 719.14,
+            "volume": 516798162
           }
         ],
         "quarterly": [
@@ -198872,8 +198904,8 @@
             "open": 764.36,
             "high": 781.62,
             "low": 686.752,
-            "close": 696.15,
-            "volume": 2652960415
+            "close": 719.14,
+            "volume": 2727542065
           }
         ],
         "yearly": [
@@ -199042,8 +199074,8 @@
             "open": 685.71,
             "high": 781.62,
             "low": 629.28,
-            "close": 696.15,
-            "volume": 14597525025
+            "close": 719.14,
+            "volume": 14672106675
           }
         ]
       }
@@ -199052,13 +199084,13 @@
       "id": "QQQ",
       "name": "Invesco NASDAQ 100",
       "type": "etf",
-      "date": "2026-12-16",
-      "close": 638.94,
-      "change_pct": 0.97,
-      "rsi14": 43.4,
-      "ma200_deviation_zscore": -2.55,
-      "price_percentile_3y": 78.7,
-      "composite_score": 33.1,
+      "date": "2026-12-17",
+      "close": 667.39,
+      "change_pct": 4.45,
+      "rsi14": 52.6,
+      "ma200_deviation_zscore": -1.88,
+      "price_percentile_3y": 82.0,
+      "composite_score": 40.0,
       "timeframes": {
         "daily": [
           {
@@ -240140,6 +240172,14 @@
             "low": 627.83,
             "close": 638.94,
             "volume": 48516405
+          },
+          {
+            "date": "2026-12-17",
+            "open": 650.732,
+            "high": 667.68,
+            "low": 650.19,
+            "close": 667.39,
+            "volume": 58032734
           }
         ],
         "weekly": [
@@ -248666,10 +248706,10 @@
           {
             "date": "2026-12-18",
             "open": 637.34,
-            "high": 641.92,
+            "high": 667.68,
             "low": 627.83,
-            "close": 638.94,
-            "volume": 48785057
+            "close": 667.39,
+            "volume": 106817791
           }
         ],
         "monthly": [
@@ -250638,8 +250678,8 @@
             "open": 665.79,
             "high": 675.45,
             "low": 627.83,
-            "close": 638.94,
-            "volume": 331884721
+            "close": 667.39,
+            "volume": 389917455
           }
         ],
         "quarterly": [
@@ -251296,8 +251336,8 @@
             "open": 742.51,
             "high": 762.86,
             "low": 606.2293,
-            "close": 638.94,
-            "volume": 2834149884
+            "close": 667.39,
+            "volume": 2892182618
           }
         ],
         "yearly": [
@@ -251466,8 +251506,8 @@
             "open": 620.06,
             "high": 762.86,
             "low": 555.6,
-            "close": 638.94,
-            "volume": 12804537083
+            "close": 667.39,
+            "volume": 12862569817
           }
         ]
       }
@@ -251476,13 +251516,13 @@
       "id": "VT",
       "name": "Vanguard 全世界",
       "type": "etf",
-      "date": "2026-12-16",
-      "close": 144.14,
-      "change_pct": 0.15,
-      "rsi14": 35.2,
-      "ma200_deviation_zscore": -3.22,
-      "price_percentile_3y": 73.1,
-      "composite_score": 29.3,
+      "date": "2026-12-17",
+      "close": 148.04,
+      "change_pct": 2.71,
+      "rsi14": 45.7,
+      "ma200_deviation_zscore": -2.56,
+      "price_percentile_3y": 78.4,
+      "composite_score": 36.3,
       "timeframes": {
         "daily": [
           {
@@ -288644,6 +288684,14 @@
             "low": 142.55,
             "close": 144.14,
             "volume": 8302715
+          },
+          {
+            "date": "2026-12-17",
+            "open": 145.67,
+            "high": 148.08,
+            "low": 145.67,
+            "close": 148.04,
+            "volume": 5512587
           }
         ],
         "weekly": [
@@ -296362,10 +296410,10 @@
           {
             "date": "2026-12-18",
             "open": 144.93,
-            "high": 145.07,
+            "high": 148.08,
             "low": 142.55,
-            "close": 144.14,
-            "volume": 8319766
+            "close": 148.04,
+            "volume": 13832353
           }
         ],
         "monthly": [
@@ -298150,8 +298198,8 @@
             "open": 152.14,
             "high": 153.0,
             "low": 142.55,
-            "close": 144.14,
-            "volume": 33434973
+            "close": 148.04,
+            "volume": 38947560
           }
         ],
         "quarterly": [
@@ -298752,8 +298800,8 @@
             "open": 158.02,
             "high": 161.2199,
             "low": 141.495,
-            "close": 144.14,
-            "volume": 162749098
+            "close": 148.04,
+            "volume": 168261685
           }
         ],
         "yearly": [
@@ -298906,8 +298954,8 @@
             "open": 142.26,
             "high": 162.71,
             "low": 133.65,
-            "close": 144.14,
-            "volume": 882796885
+            "close": 148.04,
+            "volume": 888309472
           }
         ]
       }
